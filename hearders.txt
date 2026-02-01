@@ -1,0 +1,23 @@
+GET https://openlibrary.org/search.json?title=Turing
+200
+241 ms
+Network
+
+Request Headers
+User-Agent: PostmanRuntime/7.51.0  - Identifies the request as coming from Postman (version 7.51.0) so the server knows which client is making the request.
+Accept: */* - Tells the server that the client can accept any type of response content (no specific format required).
+
+Postman-Token: b2b635a0-996e-496d-b0c5-15df4c287d1e
+Host: openlibrary.org - Host server 
+Accept-Encoding: gzip, deflate, br - Accept gzip/deflate comporess  
+Connection: keep-alive
+
+Response Headers
+Server: nginx/1.28.1
+Date: Sun, 01 Feb 2026 08:46:09 GMT
+Content-Type: application/json
+Transfer-Encoding: chunked
+Connection: keep-alive
+x-served-by: FastAPI
+Referrer-Policy: no-referrer-when-downgrade
+Content-Encoding: gzip
